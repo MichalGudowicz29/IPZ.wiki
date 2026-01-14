@@ -1,1 +1,1 @@
-Wiki odpowiada za przechowywanie raportów oraz informacji dotyczących poszczególnych sprintów
+[Sprint 1](https://github.com/MichalGudowicz29/IPZ/wiki/Sprint-1-(14.01.2026-%E2%80%90-21.01.2026))
