@@ -1,1 +1,1 @@
-Welcome to the IPZ wiki!
+Wiki odpowiada za przechowywanie raportów oraz informacji dotyczących poszczególnych sprintów
