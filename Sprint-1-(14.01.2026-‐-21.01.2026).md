@@ -1,5 +1,6 @@
 ## 1. Initial knowledge
 [Artykuł](https://arxiv.org/pdf/2304.08485)
+
 [Strona LLaVA](https://llava-vl.github.io)
 
 ## 2. Założenia
