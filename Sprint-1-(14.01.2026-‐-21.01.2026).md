@@ -1,3 +1,6 @@
+## Initial knowledge: 
+https://arxiv.org/pdf/2304.08485
+
 Uruchomienie modelu, zobaczenie jak dziala, parametry, rozne zdjecia, wady zalety ograniczenia.
 
 Cel: Program, do którego wrzucamy zdjęcia i dostajemy ich opis. Zrozumienie mechanizmu działania na surface level, pozwalający określić capability projektu, i zaproponować dalszy rozwój. 
