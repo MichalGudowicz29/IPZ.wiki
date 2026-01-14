@@ -10,6 +10,7 @@
 
 # Sprinty tygodniowe 
 [Sprint 1](https://github.com/MichalGudowicz29/IPZ/wiki/Sprint-1-(14.01.2026-%E2%80%90-21.01.2026))
+
 [Sprint 2](https://github.com/MichalGudowicz29/IPZ/wiki/Sprint-2-(21.01.2026-%E2%80%90-28.01.2026))
 
 # Sprinty laboratoryjne 
