@@ -14,5 +14,5 @@
 [Sprint T2](https://github.com/MichalGudowicz29/IPZ/wiki/Sprint-2-(21.01.2026-%E2%80%90-28.01.2026))
 
 # Sprinty laboratoryjne 
-[Sprint L1](https://github.com/MichalGudowicz29/IPZ/wiki/Sprint-2-(21.01.2026-%E2%80%90-28.01.2026))
+[Sprint L1](https://github.com/MichalGudowicz29/IPZ/wiki/Sprint-L1-(14.01.2026))
 
