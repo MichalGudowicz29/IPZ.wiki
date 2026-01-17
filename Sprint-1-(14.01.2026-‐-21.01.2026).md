@@ -16,3 +16,6 @@ Program, do którego wrzucamy zdjęcia i dostajemy ich opis. Zrozumienie mechani
 	4. Jeżeli jest to nisza to czy są datasety i demo fine tuningu 
 	5. Czy jest open source
 	6. Jak dobrze dokumentacja jest poprowadzona
+
+
+Outputem tego sprintu powinna być notatka odpowiadająca na te pytania, każdy swoją. 
