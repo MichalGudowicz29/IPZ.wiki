@@ -1,11 +1,12 @@
 # Backlog 
-- Stworzyć aplikacje z użyciem LLaVA <- Docelowo 
-- Zrobić dekompozycję powyższego podpunktu 
-- Przeczytać artykuł [Sprint T1](https://github.com/MichalGudowicz29/IPZ/wiki/Sprint-1-(14.01.2026-%E2%80%90-21.01.2026))
-- Uruchomić model [Sprint T1](https://github.com/MichalGudowicz29/IPZ/wiki/Sprint-1-(14.01.2026-%E2%80%90-21.01.2026))
-- Poznać jego ograniczenia odpowiedzieć na pytania z [Sprint T1](https://github.com/MichalGudowicz29/IPZ/wiki/Sprint-1-(14.01.2026-%E2%80%90-21.01.2026))
-- Stworzyć proof of concept <- mały, zwięzły 
-- Zastanowić się nad use case 
+- Stworzyć aplikacje z użyciem modelu VLM <- Docelowo 
+
+- [ ] Rozwinąć demo <- rozbić na podpunkty 
+- [x] Zrobić dekompozycję powyższego podpunktu (zrezygnowano z LL
+- [x] Uruchomić model [Sprint T1](https://github.com/MichalGudowicz29/IPZ/wiki/Sprint-1-(14.01.2026-%E2%80%90-21.01.2026))
+- [x] Poznać jego ograniczenia odpowiedzieć na pytania z [Sprint T1](https://github.com/MichalGudowicz29/IPZ/wiki/Sprint-1-(14.01.2026-%E2%80%90-21.01.2026))
+- [x] Stworzyć proof of concept <- mały, zwięzły 
+- [x] Zastanowić się nad use case 
 
 
 # Sprinty tygodniowe 
