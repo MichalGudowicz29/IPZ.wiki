@@ -19,3 +19,22 @@ Ustalenie dalszej ścieżki rozwoju -> Use Case
 ## Pytania
 1. Czy nie trzeba zrobic fine tuningu, 
 2. Czy można to zrobić za pomocą system promptu)
+
+
+
+--- 
+
+### Co udało się zrobić (Raport grupowy) 
+
+1. Ustalić scenariusz - Analiza zatłoczenia plaży na podstawie kamer miejskich 
+2. Przygotować architekturę docelowej aplikacji 
+3. Przygotować demo na docelowej maszynie, w pełni funkcjonalne, symulujące docelowe działanie
+4. Przygotowanie Promptu, jak i kodu, dzięki któremu jesteśmy w stanie uzyskać analizę w formacie JSON
+5. Przykładowy docelowy frontend 
+
+
+
+
+
+
+
